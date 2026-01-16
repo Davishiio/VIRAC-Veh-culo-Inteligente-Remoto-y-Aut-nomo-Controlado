@@ -110,3 +110,9 @@ Evitar que el Jetson se reinicie por caída de voltaje
 Reemplazo de piezas impresas o tornillería
 
 Documentar cualquier cambio para futuros alumnos
+
+## 📄 Licencia y Citación
+Este proyecto está protegido bajo la licencia **CC BY-NC-SA 4.0**.
+Si utilizas este código para tu investigación o proyecto académico, por favor cita:
+
+> **[Tu Apellido], [Inicial]. (2026).** *R.O.V.E.R. Incursor: Navegación Autónoma Reactiva en Entornos No Estructurados con NVIDIA Jetson*. Repositorio de GitHub. [Link a tu repo]
